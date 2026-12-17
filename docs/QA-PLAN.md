@@ -29,5 +29,9 @@ regions and behaviours, embedded item ids, journal images on disk) and
 - [ ] **Act 2: The Twist → Newscast: Euphoria vanishes again** plays the whole report (about 2:33): the opening sting,
       Dana's headlines over music, the live cross to Marcus with street noise under him, the resident's interview,
       back to Dana, the break sting (made by tools/newscast/, not by gen-audio). Reviewed by the owner 2026-11-18.
+- [ ] **Act 2 (0.13.0)**: Missing Persons (Garrety's), Hey, Vince!, A MegaMedia Production and Picking Up the
+      Pieces are new playlists; Magic Crafts and Audience with the Queen have new clips at the top (ambience) and,
+      for the Hive, the end (Carrone). The four "Carrone (radio)" lines sound like a radio. Loops repeat; nothing else
+      does. Carrone's offer says "nuyen", not "yuan".
 - [ ] **To Catch A Star → Overheard … in the garage** plays all 19 lines, ending on
       Euphoria's "I'm not getting older down here." (made by hand, not by gen-audio).

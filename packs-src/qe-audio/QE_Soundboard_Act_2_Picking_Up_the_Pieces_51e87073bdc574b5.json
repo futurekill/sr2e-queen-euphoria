@@ -1,0 +1,101 @@
+{
+  "_id": "51e87073bdc574b5",
+  "name": "QE Soundboard — Act 2: Picking Up the Pieces",
+  "description": "Click a sound to play it for everyone.",
+  "mode": -1,
+  "channel": "environment",
+  "playing": false,
+  "fade": null,
+  "folder": null,
+  "sorting": "m",
+  "seed": null,
+  "sort": 1300000,
+  "sounds": [
+    {
+      "_id": "ffad487bd5893f15",
+      "name": "Carrone: paid in full",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/pp-carrone-pay.mp3",
+      "description": "[satisfied, measured] You did what you were paid to do. [beat] MegaMedia honors its contracts. [pause] [pointed] All of their terms. That includes discretion. Not one word of this, to anyone, without my say-so.",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 100000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "de907c36aa0b60dd",
+      "name": "Carrone: the gear goes back",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/pp-carrone-kit.mp3",
+      "description": "[light, but firm] And the gear goes back. [beat] All of it. [dry] The gentlemen from Knight Errant will help you remember.",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 200000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "05b8b6c1b1d04d63",
+      "name": "Sim trailer: Against the Hive Masters",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/pp-trailer.mp3",
+      "description": "[dramatic, booming trailer voice] This season... [beat] one star... vanished into the dark. [pause] [intense] And a team of hardened professionals went in after her. [beat] Real fear. Real fire. Real sensation. [pause] [building] MegaMedia proudly presents Euphoria's final performance... [huge] Against the Hive Masters! [beat] [quick, quieter] Rated for mature sensation. Coming soon to a simdeck near you.",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 300000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "671b706382ea8cab",
+      "name": "Carrone: read what you sign",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/pp-carrone-rights.mp3",
+      "description": "[mild, unbothered] You signed the contract. [beat] Every recording of the run, every retelling. Ours. [pause] [almost kindly] Do read what you sign.",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 400000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    }
+  ],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "sr2e",
+    "systemVersion": "0.103.1"
+  },
+  "_key": "!playlists!51e87073bdc574b5"
+}

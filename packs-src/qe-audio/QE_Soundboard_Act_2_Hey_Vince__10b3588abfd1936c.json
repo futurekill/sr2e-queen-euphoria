@@ -1,0 +1,348 @@
+{
+  "_id": "10b3588abfd1936c",
+  "name": "QE Soundboard — Act 2: Hey, Vince!",
+  "description": "Click a sound to play it for everyone.",
+  "mode": -1,
+  "channel": "environment",
+  "playing": false,
+  "fade": null,
+  "folder": null,
+  "sorting": "m",
+  "seed": null,
+  "sort": 800000,
+  "sounds": [
+    {
+      "_id": "1e9fda42330546ee",
+      "name": "SFX: Strice Foods offices (loop)",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/hv-sfx-office.mp3",
+      "description": "",
+      "repeat": true,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 100000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "574632e7e78f2ae0",
+      "name": "Receptionist: welcome to Strice",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/hv-recep-greet.mp3",
+      "description": "[bright, professional] Good afternoon, and welcome to Strice Foods. [beat] How may I help you today?",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 200000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "5b2b584178d2d49f",
+      "name": "Receptionist: he's in meetings (0)",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/hv-recep-no.mp3",
+      "description": "[politely firm] I'm so sorry, Mr. Burroughs is in meetings for the rest of the day. [beat] Perhaps you could call ahead for an appointment next time?",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 300000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "e2d3ec3bb4c94b57",
+      "name": "Receptionist: see his secretary (1–2)",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/hv-recep-secretary.mp3",
+      "description": "[pleasant] Of course. [beat] Mr. Burroughs's private secretary keeps his calendar. Down the hall, last door on the left.",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 400000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "725e4f8a582cd57e",
+      "name": "Receptionist: go on back (3+)",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/hv-recep-through.mp3",
+      "description": "[warmly] Go right on back... [slight pause] if you're expected.",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 500000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "37ca69038fc0b6e9",
+      "name": "Secretary: a few hours",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/hv-sec-wait.mp3",
+      "description": "[cool, efficient] Mr. Burroughs is fully booked, I'm afraid. [beat] The earliest I can offer you is... [typing] ...a few hours from now. Please, have a seat.",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 600000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "d39a9ee8870acf64",
+      "name": "Secretary: tomorrow morning",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/hv-sec-tomorrow.mp3",
+      "description": "[apologetic but firm] I'm afraid today is impossible. [pause] First thing tomorrow morning. Shall I put you down?",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 700000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "4c851aecf381478f",
+      "name": "Secretary: he can see you now (4+)",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/hv-sec-now.mp3",
+      "description": "[surprised] Oh! [beat] Actually, he has a gap right now. [smoothly] Let me show you in.",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 800000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "f758e341b7fbc221",
+      "name": "Burroughs: come in, sit down",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/hv-burroughs-hello.mp3",
+      "description": "[jovial, too loud] Come in, come in! Sit down. [beat] Drink? I've got real Scotch here, the genuine article. [chuckles] So! What can Strice Foods do for you?",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 900000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "510bc6f7e4313c92",
+      "name": "Burroughs: changes the subject",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/hv-burroughs-sports.mp3",
+      "description": "[nervous laugh] Euphoria? Terrible business, terrible. [quickly] But you know, I really can't comment on talent. [beat] Hey — did you catch the game Sunday? [forced chuckle] What a fourth quarter, huh?",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 1000000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "5ce1386d48a5252b",
+      "name": "Burroughs: get out (0)",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/hv-burroughs-out.mp3",
+      "description": "[suddenly cold] You've got nothing. [beat] Nothing! [shouting] Get out of my office before I have you arrested!",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 1100000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "3601c1352fc0dc9e",
+      "name": "Burroughs: a partner called Craft (1)",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/hv-burroughs-craft.mp3",
+      "description": "[sweating, low] All right... all right. [beat] There's a partner. An outside man. Calls himself Craft. [quickly] He handles the production, all of it. I just... [weak laugh] I'm the name on the door. That's all.",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 1200000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "dc6efa5f75e1c21e",
+      "name": "Burroughs: everything (2+)",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/hv-burroughs-everything.mp3",
+      "description": "[collapsing, voice breaking] God help me. [pause] He came to me with this... this stuff. Golden, sweet. [shudders] I saw how it was made. Like honey. [beat] And I said yes anyway. [bitter] My division was dying. [breath] Then Ludivenko wanted her for their soy campaign... the same people who paid to have her taken the first time. [voice cracking] I told Craft it couldn't happen. And he said... [whispers] he'd take her. Make her into his—",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 1300000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "a64f4cb2fbec5e90",
+      "name": "SFX: the ant spirit manifests",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/hv-sfx-manifest.mp3",
+      "description": "",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 1400000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "cd121ea42cbed02b",
+      "name": "Burroughs: get it away!",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/hv-burroughs-scream.mp3",
+      "description": "[terrified screaming] No— no, no! [shrieking] Get it away from me! Get it AWAY!",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 1500000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "1178d709d993b107",
+      "name": "Burroughs: the plant, 10,000¥ (if he lives)",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/hv-burroughs-plant.mp3",
+      "description": "[shaking] That was one of his. [pause] He sent it for me. [beat] [desperate] Listen. The plant. South of Puyallup, off Pioneer Highway. Production's stopped and I don't know why. [beat] I sent my security chief in this morning with a team. [quietly] He hasn't called. [pleading] Ten thousand nuyen. Just find out what's going on out there.",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 1600000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "fe4506d48ce7af5a",
+      "name": "Secretary: you didn't touch him (if he dies)",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/hv-sec-after.mp3",
+      "description": "[in shock, trembling] I— I saw it. It came out of nowhere. You never touched him. [beat] I'll tell Lone Star that. [swallows] [quieter] There's... there's an address. For the royalty checks. A man called Craft. [pause] Redmond. Near St. James Lake.",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 1700000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    }
+  ],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "sr2e",
+    "systemVersion": "0.103.1"
+  },
+  "_key": "!playlists!10b3588abfd1936c"
+}

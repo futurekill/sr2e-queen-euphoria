@@ -1,0 +1,196 @@
+{
+  "_id": "577f46a3e7535a70",
+  "name": "QE Soundboard — Act 2: Missing Persons (Garrety's)",
+  "description": "Click a sound to play it for everyone.",
+  "mode": -1,
+  "channel": "environment",
+  "playing": false,
+  "fade": null,
+  "folder": null,
+  "sorting": "m",
+  "seed": null,
+  "sort": 700000,
+  "sounds": [
+    {
+      "_id": "8d8f1230a3c92469",
+      "name": "SFX: Garrety's Bar and Grill, evening (loop)",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/mp-sfx-bar.mp3",
+      "description": "",
+      "repeat": true,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 100000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "83a496e27a4de73f",
+      "name": "Garrety: grab a booth",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/mp-garrety-welcome.mp3",
+      "description": "[gruff, friendly] Evening, folks. [beat] Grab a booth anywhere, somebody'll be right with you. [chuckles] Kitchen's open till two.",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 200000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "5fcd622f1cdd97be",
+      "name": "Garrety: nobody's missing",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/mp-garrety-dunno.mp3",
+      "description": "[a little too quickly] Missing? [beat] Nah. Nobody's missing. [wiping the bar] People quit, people move on... [shrugs] It's a bar, chummer. Turnover.",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 300000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "0321705df3f97e99",
+      "name": "Garrety: Van Willis (pushed)",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/mp-garrety-van.mp3",
+      "description": "[sighs heavily] [lowers voice] Okay. Okay. Yeah... Van. Van Willis. [pause] Waited tables here. Stopped showing up about a month back. [beat] Sounds like your guy. [firm] And that's all I know.",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 400000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "da1a00d5712a0081",
+      "name": "Garrety: I got a family",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/mp-garrety-shutdown.mp3",
+      "description": "[nervous, then hard] Look. [beat] I got a business to run and a family to feed. [quietly] Whatever happened to that kid... I don't want it happening to me. [loud, for the room] You gonna order something, or what?",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 500000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "b59c78d404e1007c",
+      "name": "Wendy: hey, wait up (outside)",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/mp-wendy-outside.mp3",
+      "description": "[out of breath, hushed] Hey— hey, wait up! [beat] [glancing back] Were you the ones asking about Van Willis?",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 600000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "9b5a30b4bb7161af",
+      "name": "Wendy: I knew Van",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/mp-wendy-van.mp3",
+      "description": "[softly] I knew Van pretty well... we worked the same shift. [small laugh] Sweet kid. Not the sharpest, you know? [pause] He just... disappeared, about a month ago. [beat] I think Bill knows more than he's saying. [quickly] I don't blame him. There's been all this talk about some cult grabbing people off the street.",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 700000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "a3eed85fa67b3f75",
+      "name": "Wendy: I saw him",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/mp-wendy-saw.mp3",
+      "description": "[uneasy] Thing is... I saw him. [pause] Couple weeks back. I was, um... [embarrassed] I'd had a few, and I got off the train at the wrong stop. Streetlights were all out. [beat] And there's Van, just standing there. [voice tightening] I called his name and he turned around and... [shaky] his face. It was all scarred up, like something grew over it. [breath] He ran. [quietly] So did I.",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 800000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "8c87c6921fcb6446",
+      "name": "Wendy: Magic Crafts",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/mp-wendy-shop.mp3",
+      "description": "[thinking hard] Where? [sighs] I don't know. Some part of town I never go. [beat] [suddenly] Oh — there was a sign. He was standing right in front of this little shop. [slowly] 'Magic Crafts.'",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 900000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    }
+  ],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "sr2e",
+    "systemVersion": "0.103.1"
+  },
+  "_key": "!playlists!577f46a3e7535a70"
+}

@@ -1,0 +1,215 @@
+{
+  "_id": "71788e40677a0d8d",
+  "name": "QE Soundboard — Act 2: A MegaMedia Production",
+  "description": "Click a sound to play it for everyone.",
+  "mode": -1,
+  "channel": "environment",
+  "playing": false,
+  "fade": null,
+  "folder": null,
+  "sorting": "m",
+  "seed": null,
+  "sort": 1100000,
+  "sounds": [
+    {
+      "_id": "5de1bfbc740d3f43",
+      "name": "Carrone: we go in",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/mm-carrone-wego.mp3",
+      "description": "[slowly, thinking] Giant ants. [beat] You know... I believe you. [pause] [decisive] It's the plant. Everything leads back to that plant. [beat] We go in.",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 100000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "a83466389f40cf23",
+      "name": "Carrone: 75,000 each",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/mm-carrone-offer.mp3",
+      "description": "[businesslike] This is outside your contract, of course. So we do it properly. An official corporate action, legal, documented. [beat] We outfit you, head to toe. [pause] Seventy-five thousand noo-yen. Each.",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 200000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "ad4b7be415decc7b",
+      "name": "Carrone: everybody signs",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/mm-carrone-sign.mp3",
+      "description": "[sliding a datapad across the table] One more thing. [beat] Everybody signs. [firm] Nobody who doesn't sign goes in. That isn't negotiable.",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 300000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "c8c852194a082d9d",
+      "name": "SFX: Warden's warehouse, Tacoma docks (loop)",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/mm-sfx-warehouse.mp3",
+      "description": "",
+      "repeat": true,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 400000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "9b45c27ae703fd51",
+      "name": "Warden: the hunting party",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/mm-warden-hello.mp3",
+      "description": "[smooth, amused] Ah. The hunting party. [beat] Word gets around. [pause] So... [rubbing his hands] what will you be needing?",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 500000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "9d7e03b0eff6d024",
+      "name": "Warden: if it exists",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/mm-warden-anything.mp3",
+      "description": "[unbothered] If it exists and somebody's paying, I can get it. [beat] [dry] And somebody is very much paying.",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 600000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "f5941b18ef1841ff",
+      "name": "Warden: now that's a request",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/mm-warden-outlandish.mp3",
+      "description": "[delighted laugh] Now that... is a request. [beat] Give me ten minutes.",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 700000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "5151e0d9c2b54178",
+      "name": "Warden: it all comes back",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/mm-warden-return.mp3",
+      "description": "[pleasant, with an edge] Do remember, every piece of this comes back to me when you're done. [beat] [lightly] I count.",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 800000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "088ee8c75c1bd55a",
+      "name": "SFX: sealed transport on the highway (loop)",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/mm-sfx-truck.mp3",
+      "description": "",
+      "repeat": true,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 900000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
+      "_id": "c1d5b9952a69f1e8",
+      "name": "Carrone (radio): comms check",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/mm-carrone-radio.mp3",
+      "description": "[over the radio, calm] Command truck to team. [beat] Comms check. I'm watching every feed you've got. [pause] You need reinforcements, you ask. Carrone out.",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 1000000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    }
+  ],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "sr2e",
+    "systemVersion": "0.103.1"
+  },
+  "_key": "!playlists!71788e40677a0d8d"
+}

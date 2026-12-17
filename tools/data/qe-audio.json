@@ -64,6 +64,30 @@
     "anchor": {
       "name": "Matilda (stock) — Dana Prescott, news anchor",
       "id": "XrExE9yKIg1WjnnlVkGX"
+    },
+    "garrety": {
+      "name": "Will (stock) — Bill Garrety, bar owner",
+      "id": "bIHbv24MWmeRgasZH58o"
+    },
+    "wendy": {
+      "name": "Jessica (stock) — Wendy Phillips, waitress",
+      "id": "cgSgspJ2msm6clMCkdW9"
+    },
+    "receptionist": {
+      "name": "Bella (stock) — Strice Foods receptionist",
+      "id": "hpp4J3VqNfWAUOO0d1Us"
+    },
+    "secretary": {
+      "name": "Lily (stock) — Burroughs's private secretary",
+      "id": "pFZP5JQG7iQjIQuC4Bku"
+    },
+    "warden": {
+      "name": "George (stock) — Warden, elf armorer",
+      "id": "JBFqnCBsd6RMkjVDRZzb"
+    },
+    "trailer": {
+      "name": "Daniel (stock) — MegaMedia sim-trailer announcer",
+      "id": "onwK4e9ZLuTAKqWW03F9"
     }
   },
   "playlists": [
@@ -711,6 +735,177 @@
       ]
     },
     {
+      "name": "QE Soundboard — Act 2: Missing Persons (Garrety's)",
+      "clips": [
+        {
+          "id": "mp-sfx-bar",
+          "label": "SFX: Garrety's Bar and Grill, evening (loop)",
+          "sfx": "A busy downtown bar and grill in the evening, dance music thumping from the next room, crowd chatter and laughter, glasses clinking, arcade machines bleeping in a corner",
+          "seconds": 15,
+          "loop": true,
+          "lufs": -32
+        },
+        {
+          "id": "mp-garrety-welcome",
+          "label": "Garrety: grab a booth",
+          "voice": "garrety",
+          "text": "[gruff, friendly] Evening, folks. [beat] Grab a booth anywhere, somebody'll be right with you. [chuckles] Kitchen's open till two."
+        },
+        {
+          "id": "mp-garrety-dunno",
+          "label": "Garrety: nobody's missing",
+          "voice": "garrety",
+          "text": "[a little too quickly] Missing? [beat] Nah. Nobody's missing. [wiping the bar] People quit, people move on... [shrugs] It's a bar, chummer. Turnover."
+        },
+        {
+          "id": "mp-garrety-van",
+          "label": "Garrety: Van Willis (pushed)",
+          "voice": "garrety",
+          "text": "[sighs heavily] [lowers voice] Okay. Okay. Yeah... Van. Van Willis. [pause] Waited tables here. Stopped showing up about a month back. [beat] Sounds like your guy. [firm] And that's all I know."
+        },
+        {
+          "id": "mp-garrety-shutdown",
+          "label": "Garrety: I got a family",
+          "voice": "garrety",
+          "text": "[nervous, then hard] Look. [beat] I got a business to run and a family to feed. [quietly] Whatever happened to that kid... I don't want it happening to me. [loud, for the room] You gonna order something, or what?"
+        },
+        {
+          "id": "mp-wendy-outside",
+          "label": "Wendy: hey, wait up (outside)",
+          "voice": "wendy",
+          "text": "[out of breath, hushed] Hey— hey, wait up! [beat] [glancing back] Were you the ones asking about Van Willis?"
+        },
+        {
+          "id": "mp-wendy-van",
+          "label": "Wendy: I knew Van",
+          "voice": "wendy",
+          "text": "[softly] I knew Van pretty well... we worked the same shift. [small laugh] Sweet kid. Not the sharpest, you know? [pause] He just... disappeared, about a month ago. [beat] I think Bill knows more than he's saying. [quickly] I don't blame him. There's been all this talk about some cult grabbing people off the street."
+        },
+        {
+          "id": "mp-wendy-saw",
+          "label": "Wendy: I saw him",
+          "voice": "wendy",
+          "text": "[uneasy] Thing is... I saw him. [pause] Couple weeks back. I was, um... [embarrassed] I'd had a few, and I got off the train at the wrong stop. Streetlights were all out. [beat] And there's Van, just standing there. [voice tightening] I called his name and he turned around and... [shaky] his face. It was all scarred up, like something grew over it. [breath] He ran. [quietly] So did I."
+        },
+        {
+          "id": "mp-wendy-shop",
+          "label": "Wendy: Magic Crafts",
+          "voice": "wendy",
+          "text": "[thinking hard] Where? [sighs] I don't know. Some part of town I never go. [beat] [suddenly] Oh — there was a sign. He was standing right in front of this little shop. [slowly] 'Magic Crafts.'"
+        }
+      ]
+    },
+    {
+      "name": "QE Soundboard — Act 2: Hey, Vince!",
+      "clips": [
+        {
+          "id": "hv-sfx-office",
+          "label": "SFX: Strice Foods offices (loop)",
+          "sfx": "A quiet high-rise corporate office floor, soft air conditioning hum, distant keyboard tapping, a phone ringing softly far away, muffled conversation",
+          "seconds": 15,
+          "loop": true,
+          "lufs": -34
+        },
+        {
+          "id": "hv-recep-greet",
+          "label": "Receptionist: welcome to Strice",
+          "voice": "receptionist",
+          "text": "[bright, professional] Good afternoon, and welcome to Strice Foods. [beat] How may I help you today?"
+        },
+        {
+          "id": "hv-recep-no",
+          "label": "Receptionist: he's in meetings (0)",
+          "voice": "receptionist",
+          "text": "[politely firm] I'm so sorry, Mr. Burroughs is in meetings for the rest of the day. [beat] Perhaps you could call ahead for an appointment next time?"
+        },
+        {
+          "id": "hv-recep-secretary",
+          "label": "Receptionist: see his secretary (1–2)",
+          "voice": "receptionist",
+          "text": "[pleasant] Of course. [beat] Mr. Burroughs's private secretary keeps his calendar. Down the hall, last door on the left."
+        },
+        {
+          "id": "hv-recep-through",
+          "label": "Receptionist: go on back (3+)",
+          "voice": "receptionist",
+          "text": "[warmly] Go right on back... [slight pause] if you're expected."
+        },
+        {
+          "id": "hv-sec-wait",
+          "label": "Secretary: a few hours",
+          "voice": "secretary",
+          "text": "[cool, efficient] Mr. Burroughs is fully booked, I'm afraid. [beat] The earliest I can offer you is... [typing] ...a few hours from now. Please, have a seat."
+        },
+        {
+          "id": "hv-sec-tomorrow",
+          "label": "Secretary: tomorrow morning",
+          "voice": "secretary",
+          "text": "[apologetic but firm] I'm afraid today is impossible. [pause] First thing tomorrow morning. Shall I put you down?"
+        },
+        {
+          "id": "hv-sec-now",
+          "label": "Secretary: he can see you now (4+)",
+          "voice": "secretary",
+          "text": "[surprised] Oh! [beat] Actually, he has a gap right now. [smoothly] Let me show you in."
+        },
+        {
+          "id": "hv-burroughs-hello",
+          "label": "Burroughs: come in, sit down",
+          "voice": "burroughs",
+          "text": "[jovial, too loud] Come in, come in! Sit down. [beat] Drink? I've got real Scotch here, the genuine article. [chuckles] So! What can Strice Foods do for you?"
+        },
+        {
+          "id": "hv-burroughs-sports",
+          "label": "Burroughs: changes the subject",
+          "voice": "burroughs",
+          "text": "[nervous laugh] Euphoria? Terrible business, terrible. [quickly] But you know, I really can't comment on talent. [beat] Hey — did you catch the game Sunday? [forced chuckle] What a fourth quarter, huh?"
+        },
+        {
+          "id": "hv-burroughs-out",
+          "label": "Burroughs: get out (0)",
+          "voice": "burroughs",
+          "text": "[suddenly cold] You've got nothing. [beat] Nothing! [shouting] Get out of my office before I have you arrested!"
+        },
+        {
+          "id": "hv-burroughs-craft",
+          "label": "Burroughs: a partner called Craft (1)",
+          "voice": "burroughs",
+          "text": "[sweating, low] All right... all right. [beat] There's a partner. An outside man. Calls himself Craft. [quickly] He handles the production, all of it. I just... [weak laugh] I'm the name on the door. That's all."
+        },
+        {
+          "id": "hv-burroughs-everything",
+          "label": "Burroughs: everything (2+)",
+          "voice": "burroughs",
+          "text": "[collapsing, voice breaking] God help me. [pause] He came to me with this... this stuff. Golden, sweet. [shudders] I saw how it was made. Like honey. [beat] And I said yes anyway. [bitter] My division was dying. [breath] Then Ludivenko wanted her for their soy campaign... the same people who paid to have her taken the first time. [voice cracking] I told Craft it couldn't happen. And he said... [whispers] he'd take her. Make her into his—"
+        },
+        {
+          "id": "hv-sfx-manifest",
+          "label": "SFX: the ant spirit manifests",
+          "sfx": "The air suddenly shimmering with a rising eerie magical hum, then wet chitinous clicking and a large insect landing heavily on carpet",
+          "seconds": 4,
+          "lufs": -18
+        },
+        {
+          "id": "hv-burroughs-scream",
+          "label": "Burroughs: get it away!",
+          "voice": "burroughs",
+          "text": "[terrified screaming] No— no, no! [shrieking] Get it away from me! Get it AWAY!"
+        },
+        {
+          "id": "hv-burroughs-plant",
+          "label": "Burroughs: the plant, 10,000¥ (if he lives)",
+          "voice": "burroughs",
+          "text": "[shaking] That was one of his. [pause] He sent it for me. [beat] [desperate] Listen. The plant. South of Puyallup, off Pioneer Highway. Production's stopped and I don't know why. [beat] I sent my security chief in this morning with a team. [quietly] He hasn't called. [pleading] Ten thousand nuyen. Just find out what's going on out there."
+        },
+        {
+          "id": "hv-sec-after",
+          "label": "Secretary: you didn't touch him (if he dies)",
+          "voice": "secretary",
+          "text": "[in shock, trembling] I— I saw it. It came out of nowhere. You never touched him. [beat] I'll tell Lone Star that. [swallows] [quieter] There's... there's an address. For the royalty checks. A man called Craft. [pause] Redmond. Near St. James Lake."
+        }
+      ]
+    },
+    {
       "name": "QE Soundboard — Act 2: The Twist (other clips)",
       "clips": [
         {
@@ -762,6 +957,34 @@
       "name": "QE Soundboard — Act 2: Magic Crafts",
       "clips": [
         {
+          "id": "mc-sfx-street",
+          "label": "SFX: the Redmond Barrens at dusk (loop)",
+          "sfx": "A desolate run-down city street at dusk, distant traffic, wind blowing loose trash, a far-off dog barking, a broken neon sign buzzing and flickering",
+          "seconds": 15,
+          "loop": true,
+          "lufs": -32
+        },
+        {
+          "id": "mc-read-arrival",
+          "label": "Read-aloud: the shop at dusk",
+          "voice": "narrator",
+          "text": "[low, steady] The sun goes down behind a brown haze. [beat] The Redmond Barrens... boarded windows, dead streetlights, nobody out who doesn't have to be. [pause] The shop is right where your contacts said it would be. [beat] [quieter] And there's someone in the doorway. Not moving. Just... standing there in the shadow, watching you come."
+        },
+        {
+          "id": "mc-sfx-worker",
+          "label": "SFX: Van Willis clicks",
+          "sfx": "A possessed man making low wet clicking and chittering sounds, insect mandibles clacking, a hoarse inhuman breath",
+          "seconds": 4,
+          "lufs": -20
+        },
+        {
+          "id": "mc-sfx-roaches",
+          "label": "SFX: roaches scatter (bathroom)",
+          "sfx": "Lights flickering on and hundreds of cockroaches scurrying across a filthy tiled floor, frantic skittering",
+          "seconds": 4,
+          "lufs": -22
+        },
+        {
           "id": "mc-sfx-bell",
           "label": "SFX: shop door chime",
           "sfx": "An old shop door opening with a small brass bell, creaking floorboards",
@@ -795,8 +1018,86 @@
       ]
     },
     {
+      "name": "QE Soundboard — Act 2: A MegaMedia Production",
+      "clips": [
+        {
+          "id": "mm-carrone-wego",
+          "label": "Carrone: we go in",
+          "voice": "carrone",
+          "text": "[slowly, thinking] Giant ants. [beat] You know... I believe you. [pause] [decisive] It's the plant. Everything leads back to that plant. [beat] We go in."
+        },
+        {
+          "id": "mm-carrone-offer",
+          "label": "Carrone: 75,000 each",
+          "voice": "carrone",
+          "text": "[businesslike] This is outside your contract, of course. So we do it properly. An official corporate action, legal, documented. [beat] We outfit you, head to toe. [pause] Seventy-five thousand noo-yen. Each."
+        },
+        {
+          "id": "mm-carrone-sign",
+          "label": "Carrone: everybody signs",
+          "voice": "carrone",
+          "text": "[sliding a datapad across the table] One more thing. [beat] Everybody signs. [firm] Nobody who doesn't sign goes in. That isn't negotiable."
+        },
+        {
+          "id": "mm-sfx-warehouse",
+          "label": "SFX: Warden's warehouse, Tacoma docks (loop)",
+          "sfx": "A small dockside warehouse at night, foghorns in the distance, water lapping against pilings, a forklift beeping, metal crates being moved",
+          "seconds": 15,
+          "loop": true,
+          "lufs": -32
+        },
+        {
+          "id": "mm-warden-hello",
+          "label": "Warden: the hunting party",
+          "voice": "warden",
+          "text": "[smooth, amused] Ah. The hunting party. [beat] Word gets around. [pause] So... [rubbing his hands] what will you be needing?"
+        },
+        {
+          "id": "mm-warden-anything",
+          "label": "Warden: if it exists",
+          "voice": "warden",
+          "text": "[unbothered] If it exists and somebody's paying, I can get it. [beat] [dry] And somebody is very much paying."
+        },
+        {
+          "id": "mm-warden-outlandish",
+          "label": "Warden: now that's a request",
+          "voice": "warden",
+          "text": "[delighted laugh] Now that... is a request. [beat] Give me ten minutes."
+        },
+        {
+          "id": "mm-warden-return",
+          "label": "Warden: it all comes back",
+          "voice": "warden",
+          "text": "[pleasant, with an edge] Do remember, every piece of this comes back to me when you're done. [beat] [lightly] I count."
+        },
+        {
+          "id": "mm-sfx-truck",
+          "label": "SFX: sealed transport on the highway (loop)",
+          "sfx": "Inside a sealed armored transport truck driving on a highway at night, heavy engine rumble, road noise, creaking metal, muffled",
+          "seconds": 15,
+          "loop": true,
+          "lufs": -30
+        },
+        {
+          "id": "mm-carrone-radio",
+          "label": "Carrone (radio): comms check",
+          "voice": "carrone",
+          "text": "[over the radio, calm] Command truck to team. [beat] Comms check. I'm watching every feed you've got. [pause] You need reinforcements, you ask. Carrone out.",
+          "radio": true
+        }
+      ]
+    },
+    {
       "name": "QE Soundboard — Act 2: Audience with the Queen",
       "clips": [
+        {
+          "id": "hive-sfx-night",
+          "label": "SFX: the Amber Gel plant at night (loop)",
+          "sfx": "An abandoned industrial compound at night, wind over a flat roof, a loose sheet of metal clanging softly, a distant highway, a faint electrical hum",
+          "seconds": 15,
+          "loop": true,
+          "lufs": -32
+        },
         {
           "id": "hive-sfx-ambience",
           "label": "SFX: the Hive (loop)",
@@ -854,6 +1155,49 @@
           "label": "Euphoria: help me",
           "voice": "euphoria",
           "text": "[weak, trembling whisper] Please... please, get me out. [crying] I can hear them. I can hear them inside my head..."
+        },
+        {
+          "id": "hive-carrone-feed",
+          "label": "Carrone (radio): lost your feed",
+          "voice": "carrone",
+          "text": "[over the radio, tense] Carrone. [beat] I've lost your picture on the lower level... are you still with me? [pause] Talk to me.",
+          "radio": true
+        },
+        {
+          "id": "hive-carrone-ke",
+          "label": "Carrone (radio): Knight Errant in position",
+          "voice": "carrone",
+          "text": "[over the radio] Knight Errant is in position around the building. [beat] [carefully] Should you need them. [pause] Don't make me need them.",
+          "radio": true
+        }
+      ]
+    },
+    {
+      "name": "QE Soundboard — Act 2: Picking Up the Pieces",
+      "clips": [
+        {
+          "id": "pp-carrone-pay",
+          "label": "Carrone: paid in full",
+          "voice": "carrone",
+          "text": "[satisfied, measured] You did what you were paid to do. [beat] MegaMedia honors its contracts. [pause] [pointed] All of their terms. That includes discretion. Not one word of this, to anyone, without my say-so."
+        },
+        {
+          "id": "pp-carrone-kit",
+          "label": "Carrone: the gear goes back",
+          "voice": "carrone",
+          "text": "[light, but firm] And the gear goes back. [beat] All of it. [dry] The gentlemen from Knight Errant will help you remember."
+        },
+        {
+          "id": "pp-trailer",
+          "label": "Sim trailer: Against the Hive Masters",
+          "voice": "trailer",
+          "text": "[dramatic, booming trailer voice] This season... [beat] one star... vanished into the dark. [pause] [intense] And a team of hardened professionals went in after her. [beat] Real fear. Real fire. Real sensation. [pause] [building] MegaMedia proudly presents Euphoria's final performance... [huge] Against the Hive Masters! [beat] [quick, quieter] Rated for mature sensation. Coming soon to a simdeck near you."
+        },
+        {
+          "id": "pp-carrone-rights",
+          "label": "Carrone: read what you sign",
+          "voice": "carrone",
+          "text": "[mild, unbothered] You signed the contract. [beat] Every recording of the run, every retelling. Ours. [pause] [almost kindly] Do read what you sign."
         }
       ]
     }

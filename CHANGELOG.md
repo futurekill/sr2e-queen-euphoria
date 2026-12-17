@@ -1,5 +1,27 @@
 # Changelog
 
+## 0.13.0 — 2026-12-17
+
+### Added
+- **Soundboards for the rest of Act 2** (47 new clips):
+  - **Act 2: Missing Persons (Garrety's)** (new): the bar at night; Bill Garrety's welcome, his "nobody's missing",
+    what he admits when pushed (Van Willis) and how he shuts it down; Wendy Phillips catching them outside, her
+    story about Van and the night she saw him, and the shop sign, "Magic Crafts".
+  - **Act 2: Hey, Vince!** (new): the Strice Foods offices; the receptionist's three outcomes; the secretary's
+    wait, next-day and "he can see you now" lines; Burroughs's welcome, his change of subject, his three answers by
+    successes (get out / a partner called Craft / everything); the ant spirit manifesting, his scream; the plant and
+    his 10,000¥ offer if he lives; the secretary clearing the runners and giving Craft's address if he doesn't.
+  - **Act 2: A MegaMedia Production** (new): Carrone's "we go in", the 75,000¥ offer and the contract; Warden's
+    dockside warehouse and four of his lines; the sealed truck ride; Carrone's comms check over the radio.
+  - **Act 2: Picking Up the Pieces** (new): Carrone paying up, the gear going back, the contract's rights clause, and a
+    trailer for *Against the Hive Masters*.
+  - **Act 2: Magic Crafts**: the Barrens street at dusk, a read-aloud for the figure in the doorway, Van Willis's
+    clicking, and the roaches.
+  - **Act 2: Audience with the Queen**: the plant at night, and two Carrone radio lines from the command truck.
+- New bit-part voices (stock): Will as Bill Garrety, Jessica as Wendy, Bella as the receptionist, Lily as the
+  secretary, George as Warden, Daniel as the trailer announcer. Carrone's "nuyen" is spelled "noo-yen" in his offer:
+  his voice said "yuan" twice.
+
 ## 0.12.1 — 2026-11-20
 
 ### Fixed
