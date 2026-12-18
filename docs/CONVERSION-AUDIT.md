@@ -343,6 +343,11 @@ All five combat blocks, read off the page. `E` is Essence, `(n)A` as printed;
 
 #### Three more inherited assumptions that the printed stats contradict
 
+> **Superseded 2026-12-17.** All three "assumptions" below are printed on p.54 ("Insects Among Us"); this audit
+> missed that page. The book contradicts itself (p.54 vs the stat blocks), and the table ruled: manifested True
+> Forms have SR2 Immunity to Normal Weapons (armour 2 × Essence vs ordinary weapons: 6/6 and 10/10 on the actors);
+> Flesh Forms as printed; melee uses ordinary skill. See the wiki's Rulings page.
+
 QE's own `CLAUDE.md` carries modelling instructions taken from Double Exposure's
 ants. It warns "DE is a reference, not a template to clone" — and then clones it.
 The printed blocks disagree on all three:
@@ -365,8 +370,8 @@ Two Powers were also lost to OCR truncation and only appear on the render:
 
 ### p.38 — Vincent Burroughs (Strice Foods) — **MISSING ENTIRELY**
 
-Named NPC, Strice Food Security Director's contact and the man Craft is
-blackmailing. No actor exists.
+Named NPC: the Strice Foods exec in charge of Amber Gel (Modern Masterpieces). He took Craft's deal willingly
+(p.38); nobody blackmails him, and Henry Killian is Strice's Security Director. (Corrected 2026-12-17.)
 
 ```
   B  Q  S  C  I  W   E   M  R   Armor

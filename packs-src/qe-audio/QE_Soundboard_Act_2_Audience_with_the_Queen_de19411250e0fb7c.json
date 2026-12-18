@@ -183,6 +183,25 @@
       }
     },
     {
+      "_id": "c051e8a98e325c38",
+      "name": "Craft: flees the Hive Room",
+      "path": "modules/sr2e-queen-euphoria/assets/audio/mc-craft-flee.mp3",
+      "description": "[backing away] No. [rising panic] No! [frantic] The Queen is calling — [shrieking] I won't let you take her from me! [sobbing] I won't!",
+      "repeat": false,
+      "volume": 0.8,
+      "fade": null,
+      "sort": 1000000,
+      "channel": "",
+      "playing": false,
+      "pausedTime": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.103.1"
+      }
+    },
+    {
       "_id": "1cfc45b801089065",
       "name": "Euphoria: help me",
       "path": "modules/sr2e-queen-euphoria/assets/audio/hive-euph-weak.mp3",
@@ -190,7 +209,7 @@
       "repeat": false,
       "volume": 0.8,
       "fade": null,
-      "sort": 1000000,
+      "sort": 1100000,
       "channel": "",
       "playing": false,
       "pausedTime": null,
@@ -209,7 +228,7 @@
       "repeat": false,
       "volume": 0.8,
       "fade": null,
-      "sort": 1100000,
+      "sort": 1200000,
       "channel": "",
       "playing": false,
       "pausedTime": null,
@@ -228,7 +247,7 @@
       "repeat": false,
       "volume": 0.8,
       "fade": null,
-      "sort": 1200000,
+      "sort": 1300000,
       "channel": "",
       "playing": false,
       "pausedTime": null,

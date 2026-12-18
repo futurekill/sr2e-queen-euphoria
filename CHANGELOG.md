@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.13.1 — 2026-12-17
+
+### Added
+- **Scene Prep pages for Missing Persons (Garrety's, p.35) and Hey, Vince! (p.36–38)**, with every test and table.
+
+### Changed
+- **Ant spirits, new table ruling** (wiki Rulings): manifested True Forms have SR2 Immunity to Normal Weapons, so the
+  True Form Soldier actors carry armour 6/6 (Force 3) and 10/10 (Force 5) against ordinary weapons; spells, weapon
+  foci and insecticide get past it. Flesh Forms are unchanged. The Insect Spirits primer, which said the book has no
+  immunity, now quotes p.54 and the ruling.
+
+### Fixed
+- **The Magic Shop and A MegaMedia Production Scene Prep pages** now follow the book: Craft is not at the shop (only
+  Van Willis, as a Flesh Form Worker), and the MegaMedia page is the 75,000¥ offer, the contract, Warden and the
+  sealed truck, not a studio scene.
+- **Euphoria can't be saved** (p.53): the Hive and Picking Up the Pieces pages no longer describe the climax as a
+  rescue, and Picking Up the Pieces follows the book (Knight Errant outside, the 1,000¥ report, payment, the sim).
+- **Burroughs** is the Amber Gel executive who took Craft's deal willingly, not a blackmailed Security Director (that
+  is Henry Killian). His "he has things on me" clip is gone.
+- **Magic Crafts soundboard**: three Craft lines removed (he isn't at the shop); his "flee" line moved to the Hive.
+
 ## 0.13.0 — 2026-12-17
 
 ### Added

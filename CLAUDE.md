@@ -75,11 +75,12 @@ derivable directly from the floorplans — count grid squares, don't estimate.
   invented actors. The printed blocks (all verified at 300 dpi) are:
   **Flesh Worker F1** (p.47), **Flesh Soldiers F3/F5** (p.49/50),
   **True Soldiers F3/F5** (p.51/52), plus a singular True Soldier F3 (p.38).
-  Full tables in `docs/CONVERSION-AUDIT.md`. Three DE assumptions the printed
-  stats contradict: armour is **Force ×1 and only on True Forms** (not 2×Force,
-  and Flesh Forms have none); **Immunity to Normal Weapons is NOT a printed
-  power**; and the Flesh Soldiers use an ordinary **Unarmed Combat 3**, not
-  Willpower. Astral init **+5** was right. Do not lose **Paralyzing Touch** and
+  Full tables in `docs/CONVERSION-AUDIT.md`. **p.54 ("Insects Among Us")
+  contradicts the stat blocks** (immunity, 2×Force armour, Willpower melee).
+  Table ruling 2026-12-17 (wiki Rulings): manifested True Forms get SR2
+  Immunity to Normal Weapons, armour 2×Essence vs ordinary weapons (6/6,
+  10/10 on the actors); Flesh Forms as printed (no armour, Unarmed Combat 3);
+  melee uses ordinary skill. Euphoria can't be saved (p.53). Astral init **+5** was right. Do not lose **Paralyzing Touch** and
   **Venom** — OCR truncates the Powers line, so read the render. The
   **Weaknesses** (Reduced Senses (Sight), Vulnerability to insecticide) are the
   intended route to winning the climax and must reach the sheet.

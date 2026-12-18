@@ -933,12 +933,6 @@
           "text": "[defensive, too fast] I-I don't know what you think you've found, but it has nothing to do with me. [nervous laugh] Strice Foods runs a clean operation. [voice rising] A clean operation!"
         },
         {
-          "id": "a2-burroughs-crack",
-          "label": "Burroughs: he made me",
-          "voice": "burroughs",
-          "text": "[voice breaking] You don't understand. He— he has things on me. He said he'd ruin me! [desperate] He said nobody would get hurt..."
-        },
-        {
           "id": "a2-burroughs-lonestar",
           "label": "Burroughs: calling Lone Star",
           "voice": "burroughs",
@@ -990,30 +984,6 @@
           "sfx": "An old shop door opening with a small brass bell, creaking floorboards",
           "seconds": 3,
           "lufs": -20.5
-        },
-        {
-          "id": "mc-craft-welcome",
-          "label": "Craft: welcome",
-          "voice": "craft",
-          "text": "[overly cheerful] Welcome, welcome! Fetishes, foci, the finest reagents in the Barrens! [leaning in] Whatever you seek, friends... I can find it for you."
-        },
-        {
-          "id": "mc-craft-slip",
-          "label": "Craft: she's resting",
-          "voice": "craft",
-          "text": "Euphoria? [giggles] No, no, no, she's resting now. [whispers] She's changing. She'll be so much more than she was..."
-        },
-        {
-          "id": "mc-craft-turn",
-          "label": "Craft: you shouldn't have come",
-          "voice": "craft",
-          "text": "[suddenly cold] You shouldn't have come here. [whispers] You can feel them, can't you? Under the floor... waiting."
-        },
-        {
-          "id": "mc-craft-flee",
-          "label": "Craft: the Queen calls",
-          "voice": "craft",
-          "text": "[backing away] No. [rising panic] No! [frantic] The Queen is calling — [shrieking] I won't let you take her from me! [sobbing] I won't!"
         }
       ]
     },
@@ -1149,6 +1119,12 @@
           "label": "Craft: no!",
           "voice": "craft",
           "text": "[screaming] Get away from her! [shrieking] Children! Protect your Queen! Tear them apart!"
+        },
+        {
+          "id": "mc-craft-flee",
+          "label": "Craft: flees the Hive Room",
+          "voice": "craft",
+          "text": "[backing away] No. [rising panic] No! [frantic] The Queen is calling — [shrieking] I won't let you take her from me! [sobbing] I won't!"
         },
         {
           "id": "hive-euph-weak",

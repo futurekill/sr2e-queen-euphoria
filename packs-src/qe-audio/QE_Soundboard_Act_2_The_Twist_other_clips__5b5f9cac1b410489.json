@@ -88,25 +88,6 @@
       }
     },
     {
-      "_id": "435793f8e2079340",
-      "name": "Burroughs: he made me",
-      "path": "modules/sr2e-queen-euphoria/assets/audio/a2-burroughs-crack.mp3",
-      "description": "[voice breaking] You don't understand. He— he has things on me. He said he'd ruin me! [desperate] He said nobody would get hurt...",
-      "repeat": false,
-      "volume": 0.8,
-      "fade": null,
-      "sort": 500000,
-      "channel": "",
-      "playing": false,
-      "pausedTime": null,
-      "flags": {},
-      "_stats": {
-        "coreVersion": "13.351",
-        "systemId": "sr2e",
-        "systemVersion": "0.103.1"
-      }
-    },
-    {
       "_id": "777305aa1a7eb8ed",
       "name": "Burroughs: calling Lone Star",
       "path": "modules/sr2e-queen-euphoria/assets/audio/a2-burroughs-lonestar.mp3",
@@ -114,7 +95,7 @@
       "repeat": false,
       "volume": 0.8,
       "fade": null,
-      "sort": 600000,
+      "sort": 500000,
       "channel": "",
       "playing": false,
       "pausedTime": null,
@@ -133,7 +114,7 @@
       "repeat": false,
       "volume": 0.8,
       "fade": null,
-      "sort": 700000,
+      "sort": 600000,
       "channel": "",
       "playing": false,
       "pausedTime": null,

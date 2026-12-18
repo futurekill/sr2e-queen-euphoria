@@ -291,6 +291,78 @@
       }
     },
     {
+      "_id": "b63f95f5459e18f8",
+      "name": "Missing Persons — Garrety's Bar and Grill (p.35)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Why it's here.</strong> The silent man in the recording wears a <strong>Garrety's Bar and Grill</strong> T-shirt. The address is in any directory. This scene gives one clue: a shop called <strong>\"Magic Crafts\"</strong>.</p> <p><strong>The place.</strong> A downtown bar and grill where corp types go to feel \"street\"; it is actually safe. A bar, a dance floor, tables and booths, credstick sim and arcade machines in a corner. Every server wears the T-shirt from the sim. A big, beefy man works behind the bar.</p> <p><strong>Who's there.</strong> <strong>Bill Garrety</strong>, owner and head bartender (a Bartender contact); three waitresses and one waiter (Pedestrian contacts); at night, a troll bouncer.</p> <p><strong>The truth.</strong> The silent man was <strong>Van Willis</strong>, a waiter here. About a month ago he was dumping trash out back when he was dragged down a manhole into the sewers. Garrety saw it. He is not brave, he has heard rumors of a cult taking people, and he will not say a word.</p> <ul> <li><strong>Garrety plays dumb.</strong> Pushed, he admits only that Van Willis worked here, vanished about a month ago, and fits their description.</li> <li><strong>Two waitresses knew Willis.</strong> One only confirms he vanished. The other, <strong>Wendy Phillips</strong>, talks only away from Garrety. If they don't get her alone, she catches them as they leave.</li> <li><strong>Wendy's story.</strong> Same shift as Van; a nice kid, a bit slow. About two weeks ago, late and drunk, she got off at the wrong train stop in a strange part of town, streetlights out, and saw Van. He had what looked like scars all over his face. He ran; so did she. She doesn't know where it was, only that he stood in front of a shop called <strong>\"Magic Crafts\"</strong> (Dorin's old shop; she doesn't know that). She thinks the scars came from a cult initiation. They are patches of chitin.</li> </ul> <p><strong>Bar fight?</strong> The book says let the bar beat them senseless.</p> <p><strong>Soundboard:</strong> <em>QE Soundboard — Act 2: Missing Persons (Garrety's)</em>. No map in the book or the module; any bar map works.</p>"
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.1.0",
+        "createdTime": 1784000000000,
+        "modifiedTime": 1784000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "_id": "0fa00b8a76264955",
+      "name": "Hey, Vince! — Burroughs (p.36–38)",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Where.</strong> Burroughs, the Strice Foods exec in charge of Amber Gel, has his office on the <strong>10th floor of Soykyo Office Plaza</strong>, downtown; Strice has floors 10 and 11. Come in shooting and a large Lone Star force hauls the team off.</p> <p><strong>Getting in</strong> is a chain of <strong>Etiquette (Corporate)</strong> tests. Business suits −1 TN; street clothes and assault rifles +4 and a call to security; +2 TN for each extra character who helps; adjust for roleplaying.</p> <ul> <li><strong>Receptionist</strong> (11th floor), <strong>TN 5</strong>: 0 = he's in meetings all day, call ahead; 1–2 = see his secretary to book a time; 3+ = go on back, \"if you're expected\".</li> <li><strong>Private secretary</strong>, <strong>TN 6</strong>: the wait is <strong>8 hours ÷ successes</strong>, possibly into the next business day; <strong>4+</strong> = in at once.</li> </ul> <p><strong>Burroughs.</strong> Obese, 51, pinstripes and jewelry, close to a breakdown. A corner office with two views, a bar, and a desk terminal on the Strice system (<em>Hacking Strice</em>). He plays along with whatever business they invented, pretends he hasn't heard she's missing, and steers talk from Amber Gel to sports. If they drop the act: <strong>Etiquette (Corporate), Interrogation or Negotiation (6)</strong>, −2 if they threaten him with a copy of the recording.</p> <ul> <li><strong>0:</strong> \"You've got nothing on me\" — out, or he calls security.</li> <li><strong>1:</strong> an outside partner, <strong>Craft</strong>, handles all Amber Gel production; Burroughs is just a front.</li> <li><strong>2+:</strong> everything. Craft brought the product; Burroughs saw how it was made (\"like honey\") and went ahead anyway. Ludivenko paid for the first kidnapping and now wants Euphoria for Blue Bacosoy. Burroughs told Craft that couldn't happen, so Craft took her \"to make her into his…\"</li> </ul> <p><strong>The ambush.</strong> As they break him down, a <strong>True Form Soldier (Force 3)</strong> shimmers into being, sent by Craft to kill him. <strong>Perception (9)</strong> at the last moment: 0 = surprised; 1–3 = the spirit attacks, then they act normally; 4 = one action as it attacks, theirs first; 5+ = initiative against the spirit alone for one turn (a 4 may also act on its first action). It only wants Burroughs, ignores everyone else, and leaves once he's dead. See the Insect Spirits primer for the table's immunity ruling.</p> <p><strong>What Burroughs knows</strong> (if he lives). Craft came to him a few months ago; his Modern Masterpieces division was failing, so he took the deal and kept the source secret. Nobody upstairs asked where Amber Gel came from. A few days ago Craft said production had stopped (the Queen has the Hive working on her cocoon). This morning he sent Security Director <strong>Henry Killian</strong> and guards into the closed parts of the plant; the ants killed them. He gives the plant's address, <strong>south of Puyallup, off Pioneer Highway</strong>, and offers <strong>10,000¥</strong> to find out why production stopped.</p> <p><strong>If he dies,</strong> his <strong>secretary</strong> clears the runners and gives what she knows: the plant's address and the address Craft gave for his royalty checks, <strong>the Redmond Barrens, near St. James Lake</strong> (the Magic Shop).</p> <p><strong>Tailing him home</strong> instead: the driver needs 2+ successes on both a vehicle test (TN 4) and Stealth (TN 5). His condo has light security; the spirit still comes, and there's no secretary. If they get arrested, let them out on bail so they can finish.</p> <p><strong>The name Craft is essential.</strong> If they miss it here, it is in the Strice computer or on Burroughs's desk.</p> <p><strong>Soundboard:</strong> <em>QE Soundboard — Act 2: Hey, Vince!</em> Cast: <em>Vincent Burroughs</em>, <em>True Form Soldiers (Force 3)</em>.</p>"
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.1.0",
+        "createdTime": 1784000000000,
+        "modifiedTime": 1784000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
       "_id": "a31a3443089acb2b",
       "name": "The Magic Shop — Magic Crafts (p.39–40)",
       "type": "text",
@@ -300,7 +372,7 @@
       },
       "text": {
         "format": 1,
-        "content": "<p><strong>Craft's talismonger shop.</strong> The trail leads here. Craft appears (when present) as a filthy, unkempt man reeking of regurgitation, his behavior swinging between the affable merchant and the Ant-crazed shaman. The shop is a front and a bolthole; astral traces, ritual materials, and the smell of the Hive are all present to a careful investigator.</p> <p><strong>GM notes.</strong> Craft is a dangerous full magician (Sorcery 6 / Conjuring 5, Ant totem) — see his stat block. Do not let the team corner him easily; he would rather flee to the Hive with his prize than fight to the death in his shop. Map: <em>Craft's Magic Shop — Upper Level</em>.</p>"
+        "content": "<p><strong>Craft is not here.</strong> He hasn't been to the shop in nearly a month. The visit is for clues and a first, survivable taste of fighting ant spirits.</p> <p><strong>Arrival.</strong> Dusk in the Redmond Barrens. A dozen meters out, a figure stands in the shadow of the doorway: <strong>Van Willis</strong>, the Garrety's waiter, now a <strong>Flesh Form Worker (Force 1)</strong>, three weeks into the possession, in bulky clothes and the same torn Garrety's T-shirt. Up close the change can't be hidden. <strong>He can't fight</strong>; he just stands there looking mean, left as a scarecrow. Astrally: a human shape with an alien aura, a huge ant.</p> <p><strong>Doors.</strong> Front and alley doors are locked, <strong>Barrier Rating 5</strong>; the alley lock shows recent use.</p> <ul> <li><strong>1. Main store:</strong> fetish material worth about 2,500¥; clearly unused for a long time.</li> <li><strong>2. Downstairs living area:</strong> Craft's bolthole for being human for a while, used in the past week. Trideo, LiveSound gear, a sim player and chips (mostly Euphoria), stuffers, empty Amber Gel containers, and <strong>a crude map of the Amber Gel plant with its location</strong>. A smell of dried blood.</li> <li><strong>3. Bathroom:</strong> filthy; hundreds of roaches scatter when the lights come on.</li> <li><strong>4. Bedroom:</strong> the source of the stench. Blood-spattered pictures of Euphoria; at least one person died here. Recorders but no chips; copies of her sim outfits and wigs in the closet. Craft dressed women (mostly prostitutes) as the star; the last time was about a week before he took her.</li> </ul> <p><strong>The fight.</strong> The book says attacking ant spirits show up but gives no number or type, and wants an instructive encounter, not a final one. Suggestion: one or two <strong>Flesh Form Soldiers (Force 3)</strong>.</p> <p><strong>Next:</strong> the map points to <em>Audience With The Queen</em>; the report to Carrone leads to <em>A MegaMedia Production</em>.</p> <p><strong>Soundboard:</strong> <em>QE Soundboard — Act 2: Magic Crafts</em>. Maps: <em>Craft's Magic Shop — Upper Level</em> / <em>Lower Level</em>.</p>"
       },
       "image": {},
       "video": {
@@ -336,7 +408,7 @@
       },
       "text": {
         "format": 1,
-        "content": "<p>A MegaMedia studio scene — pressure from the corp, a public-appearance angle, or a staged event tied to the Amber Gel promotion. Use it to raise the stakes and the clock, and to give social characters room to work. Map: <em>MegaMedia — Simsense Studio</em>.</p>"
+        "content": "<p><strong>The report.</strong> Carrone hears about the ants and doesn't question their sanity: the production plant is the center of it all, and they go in. It's outside their contract, so he makes it a legal, official corporate action, outfits them completely, and offers <strong>75,000¥ each</strong>. Negotiate as normal. Then every runner signs the <strong>contract</strong> (Player Handouts); anyone who won't is out, no negotiation. (MegaMedia just lost a star, Brighton, to Brilliant Genesis and can't lose another.)</p> <p><strong>Warden.</strong> A small warehouse near the Tacoma docks and an elf armorer who can get anything you can pay for (<strong>Etiquette (Street) (3)</strong> to have heard of him). Someone will ask for something outlandish: give it to them. Track carried weight. Everything in the core book except the Medium and Heavy MGs (Harley Scorpions available); everything in the Street Samurai Catalog except the MP-Laser and the FN Medium and M107 Heavy MGs (Honda Vikings available; yes, a Minigun on a Deluxe Gyro-Mount). Comms are built into the armor.</p> <p><strong>Suggested kit per runner:</strong> medium security armor and helmet (7/7) with HUD, low-light, thermo, signal locator, smartgun link, tracking signal (4) and transceiver; two offensive and two defensive grenades; a smart primary (rifle or larger) with the extras they ask for and 6 mini-grenades; a lighter secondary and a back-up (heavy pistol or smaller); a stim patch (6) and a trauma patch (6). <strong>Everything goes back at the end.</strong></p> <p><strong>The ride.</strong> Carrone watches from a command truck and will authorize reinforcements. The team rides sealed in a bonded <strong>Russel Overland</strong> transport whose drivers can testify nobody left it.</p> <p><strong>The secret.</strong> The armor hides simsense recorders that record and transmit the whole run; Carrone expects a hell of a show. Spotting them: <strong>Electronics (B/R) (12)</strong>.</p> <p><strong>If they refuse:</strong> more money; if still no, MegaMedia's own team goes in, and the Hive may come looking for the runners later.</p> <p><strong>Soundboard:</strong> <em>QE Soundboard — Act 2: A MegaMedia Production</em>.</p>"
       },
       "image": {},
       "video": {
@@ -372,7 +444,7 @@
       },
       "text": {
         "format": 1,
-        "content": "<p><strong>The climax.</strong> The team descends into Craft's Hive to free Euphoria before her metamorphosis completes. It is a nest of chambers, cocoons, and larvae, defended by <strong>Soldier</strong> and <strong>Worker</strong> ant spirits (true and flesh forms — see the Insect Spirits primer and the Cast compendium). Craft is here, at the height of his madness, summoning his Queen.</p> <p><strong>Euphoria</strong> is cocooned and mid-metamorphosis; every round of delay is a round closer to losing her. Freeing her is a matter of cutting her loose and getting out — through the Hive's defenders.</p> <p><strong>GM notes.</strong> Workers scream to summon Soldiers and throw themselves at attackers near the cocoons or the Queen. <strong>Read the Insect Spirits primer first</strong> — it was rewritten from the printed tables and three rules this module previously used were wrong (there is no Immunity to Normal Weapons, armour is Force × 1 and only on True Forms, and melee uses ordinary skill).</p> <p><strong>Maps:</strong> <em>The Hive — Main Level</em> (p.44) then <em>The Hive — Lower Level</em> (p.45). The Lower Level is <strong>dark: neither light nor power</strong>, and every internal wall is <strong>Barrier Rating 3</strong> — the book says Soldiers making an all-out attack will use the thin walls to their advantage, so let them come through walls.</p> <p><strong>Printed occupants of the Lower Level</strong> — place these rather than improvising:</p> <ul> <li><strong>Room 1</strong> — the elevator arrives here. Empty unless the Hive has been alerted.</li> <li><strong>Room 3</strong> — six Flesh Form Workers (F1), two Flesh Form Soldiers (F3).</li> <li><strong>Room 8</strong> — the stairway exits here. Two Flesh Form Workers (F1).</li> <li><strong>Room 14</strong> — four Flesh Form Workers (F1), two Flesh Form Soldiers (F3).</li> <li><strong>Room 15</strong> — five Flesh Form Workers (F1) and a lone Flesh Form Soldier (<strong>Force 5</strong>).</li> <li><strong>Room 16</strong> — the Hive Room. The climax.</li> <li>Rooms 2, 4–7 and 9–13 are as Room 1.</li> </ul>"
+        "content": "<p><strong>The climax.</strong> The team descends into Craft's Hive to free Euphoria before her metamorphosis completes. It is a nest of chambers, cocoons, and larvae, defended by <strong>Soldier</strong> and <strong>Worker</strong> ant spirits (true and flesh forms — see the Insect Spirits primer and the Cast compendium). Craft is here, at the height of his madness, summoning his Queen.</p> <p><strong>Euphoria cannot be saved</strong> (p.53). She is the Queen's cocoon. Opening it without first banishing or destroying the Queen kills her body; banishing the Queen first leaves a body that lives, mindless and crippled. Play the climax as stopping the Hive, not as a rescue. Craft keeps two True Form Soldiers (Force 5) and himself in reserve by her cocoon and flees only if he sees no chance.</p> <p><strong>GM notes.</strong> Workers scream to summon Soldiers and throw themselves at attackers near the cocoons or the Queen. <strong>Read the Insect Spirits primer first</strong> for the table's ruling: manifested True Forms have SR2 Immunity to Normal Weapons; Flesh Forms are as printed; melee uses ordinary skill.</p> <p><strong>Maps:</strong> <em>The Hive — Main Level</em> (p.44) then <em>The Hive — Lower Level</em> (p.45). The Lower Level is <strong>dark: neither light nor power</strong>, and every internal wall is <strong>Barrier Rating 3</strong> — the book says Soldiers making an all-out attack will use the thin walls to their advantage, so let them come through walls.</p> <p><strong>Printed occupants of the Lower Level</strong> — place these rather than improvising:</p> <ul> <li><strong>Room 1</strong> — the elevator arrives here. Empty unless the Hive has been alerted.</li> <li><strong>Room 3</strong> — six Flesh Form Workers (F1), two Flesh Form Soldiers (F3).</li> <li><strong>Room 8</strong> — the stairway exits here. Two Flesh Form Workers (F1).</li> <li><strong>Room 14</strong> — four Flesh Form Workers (F1), two Flesh Form Soldiers (F3).</li> <li><strong>Room 15</strong> — five Flesh Form Workers (F1) and a lone Flesh Form Soldier (<strong>Force 5</strong>).</li> <li><strong>Room 16</strong> — the Hive Room. The climax.</li> <li>Rooms 2, 4–7 and 9–13 are as Room 1.</li> </ul>"
       },
       "image": {},
       "video": {
