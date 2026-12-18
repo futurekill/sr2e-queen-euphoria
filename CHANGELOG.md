@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.13.2 — 2026-12-18
+
+### Fixed
+- **The Strice Tar Pit IC is gray IC, not black** (core p.171 lists tar baby and tar pit under gray IC).
+
 ## 0.13.1 — 2026-12-17
 
 ### Added

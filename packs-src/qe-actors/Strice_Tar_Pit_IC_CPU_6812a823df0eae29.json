@@ -22,7 +22,7 @@
     "default": 0
   },
   "system": {
-    "icType": "black",
+    "icType": "gray",
     "rating": 4,
     "hostUuid": "Actor.613124d3b87809ff",
     "securityCode": "orange",
