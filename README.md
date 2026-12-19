@@ -1,6 +1,6 @@
 # Shadowrun 2E: Queen Euphoria
 
-A Foundry VTT V13 module bringing *Queen Euphoria* (FASA 7304) to the [Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) (`sr2e`). The 1st-edition adventure **modernized to SR2E** (using the core book's *Updating Adventures* rules): the cast, the insect Hive, the Strice Foods Matrix host, GM journals, visual handouts, and battle maps with walls, doors and links between floors.
+A Foundry VTT module bringing *Queen Euphoria* (FASA 7304) to the [Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) (`sr2e`). The 1st-edition adventure **modernized to SR2E** (using the core book's *Updating Adventures* rules): the cast, the insect Hive, the Strice Foods Matrix host, GM journals, visual handouts, and battle maps with walls, doors and links between floors.
 
 ## Contents
 
@@ -19,7 +19,7 @@ A Foundry VTT V13 module bringing *Queen Euphoria* (FASA 7304) to the [Shadowrun
 
 ## Requirements
 
-- Foundry VTT V13
+- Foundry VTT V13 or V14
 - The `sr2e` system, version 0.30.0 or later
 
 ## Installation

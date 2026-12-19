@@ -36,3 +36,6 @@ regions and behaviours, embedded item ids, journal images on disk) and
       does. Carrone's offer says "nuyen", not "yuan".
 - [ ] **To Catch A Star → Overheard … in the garage** plays all 19 lines, ending on
       Euphoria's "I'm not getting older down here." (made by hand, not by gen-audio).
+
+## Foundry v14
+- [x] On 14.369 every pack opens with no invalid entry (2026-12-19). Repeat on each new v14 build the table moves to.
