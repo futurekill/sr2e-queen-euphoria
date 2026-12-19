@@ -10279,6 +10279,318 @@
       }
     },
     {
+      "_id": "4c8e8393a6d6d8aa",
+      "name": "Strice Access IC (I/OP-1)",
+      "type": "ic",
+      "img": "modules/sr2e-queen-euphoria/assets/portraits/strice-access-ic-iop-1.webp",
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.1.0",
+        "createdTime": 1784000000000,
+        "modifiedTime": 1784000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "icType": "white",
+        "rating": 3,
+        "hostUuid": "Actor.613124d3b87809ff",
+        "securityCode": "green",
+        "alert": "none",
+        "bod": 3,
+        "evasion": 3,
+        "masking": 3,
+        "sensor": 3,
+        "attack": 3,
+        "conditionMonitor": {
+          "value": 0,
+          "max": 10
+        },
+        "initiative": {
+          "base": 8,
+          "dice": 1,
+          "value": 8
+        },
+        "specialAbilities": [
+          "Access"
+        ],
+        "notes": "<p>I/OP-1, Green-3 / Access 3. A white pyramid pulsing with energy: Burroughs's own desk terminal, 10th floor, Soykyo Office Plaza. Deception or Sleaze beats it. (QE p.34.)</p>"
+      },
+      "items": [],
+      "prototypeToken": {
+        "name": "Strice Access IC (I/OP-1)",
+        "displayName": 20,
+        "actorLink": true,
+        "width": 1,
+        "height": 1,
+        "texture": {
+          "src": "modules/sr2e-queen-euphoria/assets/portraits/strice-access-ic-iop-1.webp",
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "offsetX": 0,
+          "offsetY": 0,
+          "fit": "cover",
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "tint": "#ffffff",
+          "alphaThreshold": 0.75
+        },
+        "lockRotation": true,
+        "rotation": 0,
+        "alpha": 1,
+        "disposition": -1,
+        "displayBars": 20,
+        "bar1": {
+          "attribute": "conditionMonitor"
+        }
+      }
+    },
+    {
+      "_id": "037320e49bed72ac",
+      "name": "Strice Access IC (I/OP-2)",
+      "type": "ic",
+      "img": "modules/sr2e-queen-euphoria/assets/portraits/strice-access-ic-iop-2.webp",
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.1.0",
+        "createdTime": 1784000000000,
+        "modifiedTime": 1784000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "icType": "white",
+        "rating": 2,
+        "hostUuid": "Actor.613124d3b87809ff",
+        "securityCode": "green",
+        "alert": "none",
+        "bod": 2,
+        "evasion": 2,
+        "masking": 2,
+        "sensor": 2,
+        "attack": 2,
+        "conditionMonitor": {
+          "value": 0,
+          "max": 10
+        },
+        "initiative": {
+          "base": 7,
+          "dice": 1,
+          "value": 7
+        },
+        "specialAbilities": [
+          "Access"
+        ],
+        "notes": "<p>I/OP-2, Green-2 / Access 2. The department desktop terminals, a cluster of standard orange pyramids. Deception or Sleaze beats it. (QE p.34.)</p>"
+      },
+      "items": [],
+      "prototypeToken": {
+        "name": "Strice Access IC (I/OP-2)",
+        "displayName": 20,
+        "actorLink": true,
+        "width": 1,
+        "height": 1,
+        "texture": {
+          "src": "modules/sr2e-queen-euphoria/assets/portraits/strice-access-ic-iop-2.webp",
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "offsetX": 0,
+          "offsetY": 0,
+          "fit": "cover",
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "tint": "#ffffff",
+          "alphaThreshold": 0.75
+        },
+        "lockRotation": true,
+        "rotation": 0,
+        "alpha": 1,
+        "disposition": -1,
+        "displayBars": 20,
+        "bar1": {
+          "attribute": "conditionMonitor"
+        }
+      }
+    },
+    {
+      "_id": "6389b377b6856d47",
+      "name": "Strice Access IC (SAN)",
+      "type": "ic",
+      "img": "modules/sr2e-queen-euphoria/assets/portraits/strice-access-ic-san.webp",
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.1.0",
+        "createdTime": 1784000000000,
+        "modifiedTime": 1784000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "icType": "white",
+        "rating": 5,
+        "hostUuid": "Actor.613124d3b87809ff",
+        "securityCode": "red",
+        "alert": "none",
+        "bod": 5,
+        "evasion": 5,
+        "masking": 5,
+        "sensor": 5,
+        "attack": 5,
+        "conditionMonitor": {
+          "value": 0,
+          "max": 10
+        },
+        "initiative": {
+          "base": 14,
+          "dice": 1,
+          "value": 14
+        },
+        "specialAbilities": [
+          "Access"
+        ],
+        "notes": "<p>SAN, Red-5 / Access 5 (LTG 2206 (312-1752)). A huge crystal wall and gate bearing the Strice logo. Not fooled: passive alert on its next action. Deception or Sleaze beats it. (QE p.34; core p.170.)</p>"
+      },
+      "items": [],
+      "prototypeToken": {
+        "name": "Strice Access IC (SAN)",
+        "displayName": 20,
+        "actorLink": true,
+        "width": 1,
+        "height": 1,
+        "texture": {
+          "src": "modules/sr2e-queen-euphoria/assets/portraits/strice-access-ic-san.webp",
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "offsetX": 0,
+          "offsetY": 0,
+          "fit": "cover",
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "tint": "#ffffff",
+          "alphaThreshold": 0.75
+        },
+        "lockRotation": true,
+        "rotation": 0,
+        "alpha": 1,
+        "disposition": -1,
+        "displayBars": 20,
+        "bar1": {
+          "attribute": "conditionMonitor"
+        }
+      }
+    },
+    {
+      "_id": "bb6c72a2b3f9a6fc",
+      "name": "Strice Barrier IC (CPU)",
+      "type": "ic",
+      "img": "modules/sr2e-queen-euphoria/assets/portraits/strice-barrier-ic-cpu.webp",
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.1.0",
+        "createdTime": 1784000000000,
+        "modifiedTime": 1784000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "icType": "white",
+        "rating": 3,
+        "hostUuid": "Actor.613124d3b87809ff",
+        "securityCode": "orange",
+        "alert": "none",
+        "bod": 3,
+        "evasion": 3,
+        "masking": 3,
+        "sensor": 3,
+        "attack": 3,
+        "conditionMonitor": {
+          "value": 0,
+          "max": 10
+        },
+        "initiative": {
+          "base": 10,
+          "dice": 1,
+          "value": 10
+        },
+        "specialAbilities": [
+          "Barrier"
+        ],
+        "notes": "<p>CPU, Orange-4 / Barrier 3. A field of blue energy round the outside of the octagonal CPU room. Only Sleaze or crashing it gets through; Deception does not. (QE p.34; core p.170.)</p>"
+      },
+      "items": [],
+      "prototypeToken": {
+        "name": "Strice Barrier IC (CPU)",
+        "displayName": 20,
+        "actorLink": true,
+        "width": 1,
+        "height": 1,
+        "texture": {
+          "src": "modules/sr2e-queen-euphoria/assets/portraits/strice-barrier-ic-cpu.webp",
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "offsetX": 0,
+          "offsetY": 0,
+          "fit": "cover",
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "tint": "#ffffff",
+          "alphaThreshold": 0.75
+        },
+        "lockRotation": true,
+        "rotation": 0,
+        "alpha": 1,
+        "disposition": -1,
+        "displayBars": 20,
+        "bar1": {
+          "attribute": "conditionMonitor"
+        }
+      }
+    },
+    {
       "_id": "8a26e7df5c0982a8",
       "name": "Strice Barrier IC (DS-1)",
       "type": "ic",
@@ -10357,6 +10669,84 @@
       }
     },
     {
+      "_id": "fb383fc94d65a3e9",
+      "name": "Strice Blaster IC (SM)",
+      "type": "ic",
+      "img": "modules/sr2e-queen-euphoria/assets/portraits/strice-blaster-ic-sm.webp",
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.1.0",
+        "createdTime": 1784000000000,
+        "modifiedTime": 1784000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "icType": "gray",
+        "rating": 3,
+        "hostUuid": "Actor.613124d3b87809ff",
+        "securityCode": "orange",
+        "alert": "none",
+        "bod": 3,
+        "evasion": 3,
+        "masking": 3,
+        "sensor": 3,
+        "attack": 3,
+        "conditionMonitor": {
+          "value": 0,
+          "max": 10
+        },
+        "initiative": {
+          "base": 10,
+          "dice": 1,
+          "value": 10
+        },
+        "specialAbilities": [
+          "Blaster"
+        ],
+        "notes": "<p>SM, Orange-4 / Blaster 3. A small turret on top of the slave module's truck icon. Fights like Killer; if it crashes the persona it rolls 3 dice vs the MPCP Rating, each extra success burning one MPCP point (Hardening is a threshold). (QE p.34; core p.170.)</p>"
+      },
+      "items": [],
+      "prototypeToken": {
+        "name": "Strice Blaster IC (SM)",
+        "displayName": 20,
+        "actorLink": true,
+        "width": 1,
+        "height": 1,
+        "texture": {
+          "src": "modules/sr2e-queen-euphoria/assets/portraits/strice-blaster-ic-sm.webp",
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "offsetX": 0,
+          "offsetY": 0,
+          "fit": "cover",
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "tint": "#ffffff",
+          "alphaThreshold": 0.75
+        },
+        "lockRotation": true,
+        "rotation": 0,
+        "alpha": 1,
+        "disposition": -1,
+        "displayBars": 20,
+        "bar1": {
+          "attribute": "conditionMonitor"
+        }
+      }
+    },
+    {
       "_id": "613124d3b87809ff",
       "name": "Strice Foods Host",
       "type": "host",
@@ -10392,7 +10782,7 @@
           "slave": 4
         },
         "securityValueOverride": 0,
-        "notes": "<p>Strice Foods' deliberately low-cost corporate system (QE p.34), modelled as one SR2E host at <strong>Orange-4</strong>. The SR1 map's per-node codes are MANUAL:</p><ul><li><strong>SAN</strong> (gateway, #2206 / 312-1752) — Red-5, Access 5: a tougher Logon than the host baseline.</li><li><strong>SPU-1</strong> — Orange-3: <em>Trace-and-Dump 3</em>.</li><li><strong>CPU</strong> — Orange-4: <em>Barrier 3</em> + <em>Tar Pit 4</em>.</li><li><strong>DS-1</strong> — Orange-3, Barrier 4: purchase orders — the MegaMedia deal (1,280,000¥ for Euphoria's three appearances) and Knight Errant expenditures. 4 files × 70 Mp = <strong>28,000¥</strong> fenced.</li><li><strong>DS-2</strong> — Orange-5, Scramble 3: Accounts Receivable. 3 files × 80 Mp = <strong>60,000¥</strong>.</li><li><strong>DS-3</strong> — Green-3: Seattle retailer/distributor list. 2 files × 40 Mp = <strong>4,000¥</strong>.</li></ul><p><strong>Trigger:</strong> an external alert shuts the system down within two minutes. Any Trace result prints at <strong>Vincent Burroughs'</strong> terminal and he calls Lone Star — immediately if he is in-office by day, otherwise next morning. No vital clue lives here; the run is for paydata and the MegaMedia/Craft trail.</p>"
+        "notes": "<p>Strice Foods' deliberately low-cost corporate system (QE p.34), modelled as one SR2E host at <strong>Orange-4</strong>. The SR1 map's per-node codes are MANUAL:</p><ul><li><strong>SAN</strong> (gateway, #2206 / 312-1752) — Red-5, Access 5: a tougher Logon than the host baseline.</li><li><strong>SPU-1</strong> — Orange-3: <em>Trace-and-Dump 3</em>.</li><li><strong>SPU-2</strong> — Orange-3: <em>Killer 4</em>.</li><li><strong>I/OP-1</strong> — Green-3, Access 3: Burroughs’ desk terminal (10th floor, Soykyo Office Plaza, Downtown).</li><li><strong>I/OP-2</strong> — Green-2, Access 2: department terminals.</li><li><strong>SM</strong> — Orange-4: <em>Blaster 3</em>. The delivery-truck slave module; the Amber Gel plant’s address (Puyallup Barrens) is here.</li><li><strong>CPU</strong> — Orange-4: <em>Barrier 3</em> + <em>Tar Pit 4</em>.</li><li><strong>DS-1</strong> — Orange-3, Barrier 4: purchase orders — the MegaMedia deal (1,280,000¥ for Euphoria's three appearances) and Knight Errant expenditures. 4 files × 70 Mp = <strong>28,000¥</strong> fenced.</li><li><strong>DS-2</strong> — Orange-5, Scramble 3: Accounts Receivable. 3 files × 80 Mp = <strong>60,000¥</strong>.</li><li><strong>DS-3</strong> — Green-3: Seattle retailer/distributor list. 2 files × 40 Mp = <strong>4,000¥</strong>.</li></ul><p><strong>Trigger:</strong> an external alert shuts the system down within two minutes. Any Trace result prints at <strong>Vincent Burroughs'</strong> terminal and he calls Lone Star — immediately if he is in-office by day, otherwise next morning. No vital clue lives here; the run is for paydata and the MegaMedia/Craft trail.</p>"
       },
       "items": [],
       "prototypeToken": {
@@ -10419,6 +10809,84 @@
         "alpha": 1,
         "disposition": -1,
         "displayBars": 0
+      }
+    },
+    {
+      "_id": "6696bead8de28f2c",
+      "name": "Strice Killer IC (SPU-2)",
+      "type": "ic",
+      "img": "modules/sr2e-queen-euphoria/assets/portraits/strice-killer-ic-spu-2.webp",
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "sr2e",
+        "systemVersion": "0.1.0",
+        "createdTime": 1784000000000,
+        "modifiedTime": 1784000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "system": {
+        "icType": "gray",
+        "rating": 4,
+        "hostUuid": "Actor.613124d3b87809ff",
+        "securityCode": "orange",
+        "alert": "none",
+        "bod": 4,
+        "evasion": 4,
+        "masking": 4,
+        "sensor": 4,
+        "attack": 4,
+        "conditionMonitor": {
+          "value": 0,
+          "max": 10
+        },
+        "initiative": {
+          "base": 11,
+          "dice": 1,
+          "value": 11
+        },
+        "specialAbilities": [
+          "Killer"
+        ],
+        "notes": "<p>SPU-2, Orange-3 / Killer 4. If it materializes, a sparkling diamond of orange energy. Matrix combat: each success is one box on the persona. (QE p.34; core p.171.)</p>"
+      },
+      "items": [],
+      "prototypeToken": {
+        "name": "Strice Killer IC (SPU-2)",
+        "displayName": 20,
+        "actorLink": true,
+        "width": 1,
+        "height": 1,
+        "texture": {
+          "src": "modules/sr2e-queen-euphoria/assets/portraits/strice-killer-ic-spu-2.webp",
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "offsetX": 0,
+          "offsetY": 0,
+          "fit": "cover",
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "tint": "#ffffff",
+          "alphaThreshold": 0.75
+        },
+        "lockRotation": true,
+        "rotation": 0,
+        "alpha": 1,
+        "disposition": -1,
+        "displayBars": 20,
+        "bar1": {
+          "attribute": "conditionMonitor"
+        }
       }
     },
     {

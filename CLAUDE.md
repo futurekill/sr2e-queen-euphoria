@@ -93,8 +93,8 @@ derivable directly from the floorplans — count grid squares, don't estimate.
   themselves needed rounding, which they do not.
 - **Strice Matrix** — convert the printed system map (QE p.34) to **one** `host`
   actor (multi-node hosts are unsupported) at one representative Security Code;
-  copy each printed IC rating directly (Trace-and-Dump 3, Tar Pit 4, Barrier 3/4,
-  Scramble 3); the IC→host link lives on each IC's `system.hostUuid`
+  copy each printed IC rating directly (all ten have actors since 0.14.0: Access 5/3/2,
+  Barrier 4/3, Scramble 3, Trace-and-Dump 3, Killer 4, Blaster 3, Tar Pit 4 (gray)); the IC→host link lives on each IC's `system.hostUuid`
   (`Actor.<stableId>`). Per-node operation TNs / success thresholds / Reaction
   Time are MANUAL (linked IC inherit the one host code). Prototype the
   Adventure-import UUID resolution early (Phase-1 gate).

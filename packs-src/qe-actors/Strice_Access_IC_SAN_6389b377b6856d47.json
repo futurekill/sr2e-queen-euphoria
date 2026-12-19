@@ -1,0 +1,79 @@
+{
+  "_id": "6389b377b6856d47",
+  "name": "Strice Access IC (SAN)",
+  "type": "ic",
+  "img": "modules/sr2e-queen-euphoria/assets/portraits/strice-access-ic-san.webp",
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "sr2e",
+    "systemVersion": "0.1.0",
+    "createdTime": 1784000000000,
+    "modifiedTime": 1784000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "icType": "white",
+    "rating": 5,
+    "hostUuid": "Actor.613124d3b87809ff",
+    "securityCode": "red",
+    "alert": "none",
+    "bod": 5,
+    "evasion": 5,
+    "masking": 5,
+    "sensor": 5,
+    "attack": 5,
+    "conditionMonitor": {
+      "value": 0,
+      "max": 10
+    },
+    "initiative": {
+      "base": 14,
+      "dice": 1,
+      "value": 14
+    },
+    "specialAbilities": [
+      "Access"
+    ],
+    "notes": "<p>SAN, Red-5 / Access 5 (LTG 2206 (312-1752)). A huge crystal wall and gate bearing the Strice logo. Not fooled: passive alert on its next action. Deception or Sleaze beats it. (QE p.34; core p.170.)</p>"
+  },
+  "items": [],
+  "prototypeToken": {
+    "name": "Strice Access IC (SAN)",
+    "displayName": 20,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/sr2e-queen-euphoria/assets/portraits/strice-access-ic-san.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "cover",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "conditionMonitor"
+    }
+  },
+  "_key": "!actors!6389b377b6856d47"
+}

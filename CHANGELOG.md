@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.14.0 — 2026-12-18
+
+### Added
+- **The rest of the Strice IC (p.34)**, each linked to the Strice Foods Host with its own portrait:
+  Access 5 (SAN), Access 3 (I/OP-1), Access 2 (I/OP-2), Killer 4 (SPU-2), Blaster 3 (SM) and Barrier 3 (CPU).
+  Every IC on the printed map now has an actor (ten in all).
+
+### Changed
+- The Strice Foods Host notes list every node, including SPU-2, both I/O ports and the slave module.
+
 ## 0.13.2 — 2026-12-18
 
 ### Fixed

@@ -18,6 +18,7 @@ regions and behaviours, embedded item ids, journal images on disk) and
 
 ## Cast and journals
 - [ ] Each cast member's sheet opens with its items, spells and portrait.
+- [ ] **Strice IC (0.14.0):** the Cast has ten Strice IC; each shows its portrait, links to the Strice Foods Host, and takes the host's Security Code and alert.
 - [ ] The Visual Handouts journal shows every image; **Show Players** works.
 
 ## Soundboard (qe-audio)

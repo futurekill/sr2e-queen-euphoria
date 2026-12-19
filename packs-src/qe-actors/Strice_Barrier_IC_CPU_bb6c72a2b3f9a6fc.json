@@ -1,0 +1,79 @@
+{
+  "_id": "bb6c72a2b3f9a6fc",
+  "name": "Strice Barrier IC (CPU)",
+  "type": "ic",
+  "img": "modules/sr2e-queen-euphoria/assets/portraits/strice-barrier-ic-cpu.webp",
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "sr2e",
+    "systemVersion": "0.1.0",
+    "createdTime": 1784000000000,
+    "modifiedTime": 1784000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "icType": "white",
+    "rating": 3,
+    "hostUuid": "Actor.613124d3b87809ff",
+    "securityCode": "orange",
+    "alert": "none",
+    "bod": 3,
+    "evasion": 3,
+    "masking": 3,
+    "sensor": 3,
+    "attack": 3,
+    "conditionMonitor": {
+      "value": 0,
+      "max": 10
+    },
+    "initiative": {
+      "base": 10,
+      "dice": 1,
+      "value": 10
+    },
+    "specialAbilities": [
+      "Barrier"
+    ],
+    "notes": "<p>CPU, Orange-4 / Barrier 3. A field of blue energy round the outside of the octagonal CPU room. Only Sleaze or crashing it gets through; Deception does not. (QE p.34; core p.170.)</p>"
+  },
+  "items": [],
+  "prototypeToken": {
+    "name": "Strice Barrier IC (CPU)",
+    "displayName": 20,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/sr2e-queen-euphoria/assets/portraits/strice-barrier-ic-cpu.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "cover",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "conditionMonitor"
+    }
+  },
+  "_key": "!actors!bb6c72a2b3f9a6fc"
+}
